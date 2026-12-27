@@ -27,6 +27,9 @@ export interface Book {
   affiliateUrl: string | null;
   publisherUrl: string | null;
   retailerName?: string | null;
+  /** Opt-in free resource (for example a charity book given free to families).
+   *  Publishes without an Amazon product or cover, linking to publisherUrl. */
+  freeResource?: boolean;
   mlbSummary: string | null;
   verificationStatus: string;
   sourceUrl: string | null;

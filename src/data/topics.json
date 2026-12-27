@@ -6,7 +6,10 @@
     "icon": "crib",
     "description": "Books for babies in the NICU, premature birth, and the journey of growing stronger.",
     "descriptionEs": "Libros para bebés en la UCIN, sobre el nacimiento prematuro y el camino hacia hacerse más fuertes.",
-    "matchTopics": ["NICU", "Prematurity"]
+    "matchTopics": [
+      "NICU",
+      "Prematurity"
+    ]
   },
   {
     "slug": "siblings",
@@ -15,7 +18,9 @@
     "icon": "siblings",
     "description": "Stories to help brothers and sisters feel included, understood, and important.",
     "descriptionEs": "Historias para ayudar a hermanos y hermanas a sentirse incluidos, comprendidos e importantes.",
-    "matchTopics": ["Sibling Education"]
+    "matchTopics": [
+      "Sibling Education"
+    ]
   },
   {
     "slug": "hospital-stays",
@@ -24,7 +29,14 @@
     "icon": "hospital",
     "description": "Preparing for surgery, tests, procedures, and hospital visits with courage and calm.",
     "descriptionEs": "Preparación para cirugías, pruebas, procedimientos y visitas al hospital con valentía y calma.",
-    "matchTopics": ["Surgery", "Medical Equipment", "NICU Staff", "Care Team", "Hospitalization", "Tonsillectomy"]
+    "matchTopics": [
+      "Surgery",
+      "Medical Equipment",
+      "NICU Staff",
+      "Care Team",
+      "Hospitalization",
+      "Tonsillectomy"
+    ]
   },
   {
     "slug": "cardiac",
@@ -33,7 +45,9 @@
     "icon": "heart",
     "description": "Books about heart conditions, procedures, and loving, strong hearts.",
     "descriptionEs": "Libros sobre afecciones cardíacas, procedimientos y corazones fuertes y llenos de amor.",
-    "matchTopics": ["Cardiac"]
+    "matchTopics": [
+      "Cardiac"
+    ]
   },
   {
     "slug": "respiratory",
@@ -42,7 +56,12 @@
     "icon": "lungs",
     "description": "Support for breathing tubes, oxygen, ventilators, and respiratory challenges.",
     "descriptionEs": "Apoyo para tubos de respiración, oxígeno, ventiladores y desafíos respiratorios.",
-    "matchTopics": ["Respiratory", "Ventilation", "Oxygen/CPAP", "Tracheostomy"]
+    "matchTopics": [
+      "Respiratory",
+      "Ventilation",
+      "Oxygen/CPAP",
+      "Tracheostomy"
+    ]
   },
   {
     "slug": "feeding-tubes",
@@ -51,7 +70,9 @@
     "icon": "feeding",
     "description": "Stories about NG tubes, G-tubes, and mealtime in a new way.",
     "descriptionEs": "Historias sobre sondas nasogástricas, sondas gástricas y una nueva forma de vivir la hora de comer.",
-    "matchTopics": ["Feeding/G-tube"]
+    "matchTopics": [
+      "Feeding/G-tube"
+    ]
   },
   {
     "slug": "oncology",
@@ -60,7 +81,9 @@
     "icon": "ribbon",
     "description": "Books for kids facing cancer, treatments, and the people who care for them.",
     "descriptionEs": "Libros para niños que enfrentan el cáncer, sus tratamientos y las personas que los cuidan.",
-    "matchTopics": ["Oncology"]
+    "matchTopics": [
+      "Oncology"
+    ]
   },
   {
     "slug": "transplant",
@@ -69,7 +92,15 @@
     "icon": "transplant",
     "description": "Books about waiting for, receiving, and living with an organ transplant.",
     "descriptionEs": "Libros sobre la espera, la recepción y la vida después de un trasplante de órgano.",
-    "matchTopics": ["Transplant", "Organ Transplant", "Organ Donation", "Kidney Transplant", "Heart Transplant", "Liver Transplant", "Lung Transplant"]
+    "matchTopics": [
+      "Transplant",
+      "Organ Transplant",
+      "Organ Donation",
+      "Kidney Transplant",
+      "Heart Transplant",
+      "Liver Transplant",
+      "Lung Transplant"
+    ]
   },
   {
     "slug": "kidney-dialysis",
@@ -78,7 +109,14 @@
     "icon": "kidney",
     "description": "Books that explain kidney disease, dialysis, kidney function, and kidney transplant for children.",
     "descriptionEs": "Libros que explican la enfermedad renal, la diálisis, la función renal y el trasplante de riñón para niños.",
-    "matchTopics": ["Kidney", "Kidney Disease", "Dialysis", "Nephrology", "Kidney Transplant", "Renal"]
+    "matchTopics": [
+      "Kidney",
+      "Kidney Disease",
+      "Dialysis",
+      "Nephrology",
+      "Kidney Transplant",
+      "Renal"
+    ]
   },
   {
     "slug": "brain-neurology",
@@ -87,7 +125,17 @@
     "icon": "brain",
     "description": "Books about seizures, epilepsy, brain tumors, brain injury, neurosurgery, stroke, and neurological care.",
     "descriptionEs": "Libros sobre convulsiones, epilepsia, tumores cerebrales, lesiones cerebrales, neurocirugía, derrames cerebrales y atención neurológica.",
-    "matchTopics": ["Neurology", "Epilepsy", "Seizures", "Brain Tumor", "Traumatic Brain Injury", "TBI", "Brain Injury", "Stroke", "Neurosurgery"]
+    "matchTopics": [
+      "Neurology",
+      "Epilepsy",
+      "Seizures",
+      "Brain Tumor",
+      "Traumatic Brain Injury",
+      "TBI",
+      "Brain Injury",
+      "Stroke",
+      "Neurosurgery"
+    ]
   },
   {
     "slug": "sickle-cell-hematology",
@@ -96,7 +144,12 @@
     "icon": "blood",
     "description": "Books about sickle cell disease, blood disorders, clinic visits, pain crises, and hematology care.",
     "descriptionEs": "Libros sobre la enfermedad de células falciformes, trastornos de la sangre, visitas clínicas, crisis de dolor y atención hematológica.",
-    "matchTopics": ["Sickle Cell", "Sickle Cell Disease", "Hematology", "Blood Disorders"]
+    "matchTopics": [
+      "Sickle Cell",
+      "Sickle Cell Disease",
+      "Hematology",
+      "Blood Disorders"
+    ]
   },
   {
     "slug": "genetics-rare-disease",
@@ -105,7 +158,12 @@
     "icon": "dna",
     "description": "Celebrating unique kids and explaining rare diagnoses.",
     "descriptionEs": "Celebrando a niños únicos y explicando diagnósticos poco frecuentes.",
-    "matchTopics": ["Genetics", "Rare Disease", "Genetic Condition", "Rare Genetic Disease"]
+    "matchTopics": [
+      "Genetics",
+      "Rare Disease",
+      "Genetic Condition",
+      "Rare Genetic Disease"
+    ]
   },
   {
     "slug": "grief-loss",
@@ -114,7 +172,9 @@
     "icon": "grief",
     "description": "Gentle books to help kids process sadness and remember love.",
     "descriptionEs": "Libros cuidadosos para ayudar a los niños a procesar la tristeza y recordar el amor.",
-    "matchTopics": ["Grief/Loss"]
+    "matchTopics": [
+      "Grief/Loss"
+    ]
   },
   {
     "slug": "feelings-coping",
@@ -123,7 +183,9 @@
     "icon": "feelings",
     "description": "Books to help kids handle hospital fears, big feelings, and finding calm.",
     "descriptionEs": "Libros para ayudar a los niños a manejar los miedos al hospital, los grandes sentimientos y encontrar calma.",
-    "matchTopics": ["Coping & Feelings"]
+    "matchTopics": [
+      "Coping & Feelings"
+    ]
   },
   {
     "slug": "parent-resources",
@@ -132,7 +194,26 @@
     "icon": "family",
     "description": "Books for parents and caregivers to learn, heal, and feel supported.",
     "descriptionEs": "Libros para que padres y cuidadores aprendan, sanen y se sientan apoyados.",
-    "matchTopics": ["Parent Resources"],
-    "matchBookTypes": ["Guides & Resources"]
+    "matchTopics": [
+      "Parent Resources"
+    ],
+    "matchBookTypes": [
+      "Guides & Resources"
+    ]
+  },
+  {
+    "slug": "diabetes",
+    "label": "Diabetes",
+    "labelEs": "Diabetes",
+    "icon": "ribbon",
+    "description": "Stories that help children understand type 1 diabetes, blood-sugar checks, lows, and daily life with insulin.",
+    "descriptionEs": "Historias que ayudan a los niños a entender la diabetes tipo 1, los controles de azúcar en sangre, las bajas y la vida diaria con insulina.",
+    "matchTopics": [
+      "Diabetes",
+      "Type 1 Diabetes",
+      "Insulin",
+      "Low Blood Sugar",
+      "New Diagnosis"
+    ]
   }
 ]

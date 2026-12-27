@@ -75,6 +75,14 @@ for (const book of books) {
   // A publisher/charity/direct-sale link may remain in the research catalog, but
   // the book is removed from the public site until a real Amazon product listing
   // has been confirmed and stored in amazonProductUrl.
+  if (!productId && book.freeResource && String(book.publisherUrl ?? '').startsWith('https://')) {
+    // Opt-in free resource (charity book given free to families). No Amazon
+    // listing exists by design, so keep it public with its publisher link.
+    const primaryTopic = book.medicalTopics?.[0] ?? 'Uncategorized';
+    byPrimaryTopic.set(primaryTopic, (byPrimaryTopic.get(primaryTopic) ?? 0) + 1);
+    continue;
+  }
+
   if (!productId) {
     book.verificationStatus = 'Hidden - no confirmed Amazon link';
     removedFromPublic.push(`${book.title} (${book.slug})`);

@@ -6949,5 +6949,119 @@
     "sourceCollections": [
       "Loeys-Dietz Syndrome Foundation resources"
     ]
+  },
+  {
+    "affiliateUrl": null,
+    "ageMax": 9,
+    "ageMin": 5,
+    "amazonProductUrl": "https://www.amazon.com/dp/B0FDK1N9M5?tag=mightylittle-20",
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "author": "Jake Lockett",
+    "bookType": "Storybooks",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9798885547970-L.jpg",
+    "faithBased": false,
+    "featured": false,
+    "format": "Storybook",
+    "illustrator": "Adriana Predoi",
+    "isbn": "9798885547970",
+    "medicalTopics": [
+      "Respiratory",
+      "Asthma",
+      "Inhaler",
+      "Coping & Feelings"
+    ],
+    "mlbSummary": "Jacob explains asthma from the inside: when an attack comes, he feels like an astronaut floating off into space with an empty air tank. Told in the first person by an author who lives with asthma, it is an honest, hopeful look at attacks, inhalers, and staying calm.",
+    "notes": "ASIN B0FDK1N9M5 corroborated Dec 14, 2026: MyUS listing mirroring Amazon data ties that ASIN to ISBN-13 979-8885547970, Free Spirit Publishing, Apr 14, 2026, 36 pages; Google Books confirms that ISBN is the paperback. Live Amazon page itself still not directly verified (Amazon blocks AI agents). Cover via Open Library ISBN candidate, not visually verified.",
+    "publicationYear": 2026,
+    "publisherUrl": null,
+    "retailerName": null,
+    "siblingFocus": false,
+    "slug": "my-life-as-an-asthmanaut",
+    "sourceCollections": [
+      "MLB library-gap expansion Dec 2026"
+    ],
+    "sourceUrl": null,
+    "title": "My Life as an Asthmanaut",
+    "verificationStatus": "Ready for website"
+  },
+  {
+    "affiliateUrl": null,
+    "ageMax": 9,
+    "ageMin": 5,
+    "amazonProductUrl": "https://www.amazon.com/dp/B0FDJSCW4L?tag=mightylittle-20",
+    "audience": "Children with Epilepsy & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "author": "Jenna Elyse Johnson",
+    "bookType": "Storybooks",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9798885547253-L.jpg",
+    "faithBased": false,
+    "featured": false,
+    "format": "Storybook",
+    "illustrator": "Sue Teodoro",
+    "isbn": "9798885547253",
+    "medicalTopics": [
+      "Neurology",
+      "Epilepsy",
+      "Seizures",
+      "Service Dogs"
+    ],
+    "mlbSummary": "Jen's brain is full of electricity, but sometimes the signals get mixed up like a lightning storm and she has a seizure. With her family, friends, and service dog Hamilton beside her, Jen explains epilepsy in her own words.",
+    "notes": "ASIN B0FDJSCW4L corroborated by two sources tied to the paperback ISBN. Cover via Open Library ISBN candidate, not visually verified.",
+    "publicationYear": 2026,
+    "publisherUrl": null,
+    "retailerName": null,
+    "siblingFocus": false,
+    "slug": "i-spark-like-lightning",
+    "sourceCollections": [
+      "MLB library-gap expansion Dec 2026"
+    ],
+    "sourceUrl": null,
+    "title": "I Spark Like Lightning",
+    "verificationStatus": "Ready for website"
+  },
+  {
+    "affiliateUrl": null,
+    "ageMax": null,
+    "ageMin": null,
+    "amazonProductUrl": null,
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "author": "Kim Gosselin",
+    "bookType": "Storybooks",
+    "coverImage": null,
+    "faithBased": false,
+    "featured": false,
+    "format": "Storybook",
+    "illustrator": "Terry Ravanelli",
+    "isbn": null,
+    "medicalTopics": [
+      "Diabetes",
+      "Type 1 Diabetes",
+      "New Diagnosis"
+    ],
+    "mlbSummary": "Brian has just been diagnosed with type 1 diabetes, and so has his teddy bear, Rufus. Together they learn about blood-sugar checks and insulin, one small brave step at a time. The book comes free in Breakthrough T1D's Bag of Hope for newly diagnosed children 11 and under in the US, with the Rufus bear, a parent guide, and a companion app.",
+    "notes": "Free resource, no purchase needed; Bag of Hope contents verified on Breakthrough T1D site Dec 12, 2026. Illustrator Terry Ravanelli per Smithsonian National Museum of American History record nmah_1920104 (JayJo Books, copyright 2001; some sources cite 1998 first publication).",
+    "publicationYear": 2001,
+    "publisherUrl": "https://www.breakthrought1d.org/support-children/",
+    "retailerName": "Breakthrough T1D",
+    "siblingFocus": false,
+    "slug": "rufus-comes-home",
+    "sourceCollections": [
+      "MLB library-gap expansion Dec 2026"
+    ],
+    "sourceUrl": "https://www.breakthrought1d.org/support-children/",
+    "title": "Rufus Comes Home",
+    "verificationStatus": "Ready for website",
+    "freeResource": true
   }
 ]

@@ -190,13 +190,16 @@ export function isPublicReady(book: Book): boolean {
   const explicitlySecular = book.faithBased === false;
   const amazonPassedAudit = book.amazonVerified !== false;
   const coverPassedAudit = book.coverVerified !== false;
+  const hasFreeResourceLink = Boolean(
+    book.freeResource && book.publisherUrl?.startsWith('https://'),
+  );
 
   return Boolean(
     verified &&
       explicitlySecular &&
-      hasDirectAmazonProduct &&
+      (hasDirectAmazonProduct || hasFreeResourceLink) &&
       amazonPassedAudit &&
-      hasUsableCover &&
+      (hasUsableCover || hasFreeResourceLink) &&
       coverPassedAudit &&
       book.title?.trim() &&
       book.author?.trim() &&
