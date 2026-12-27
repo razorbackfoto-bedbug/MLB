@@ -28,6 +28,25 @@ const coverImage = coverCandidatesFor(book)[0] ?? book.coverImage ?? undefined;
 const hasSpanishAlternate = getSpanishBooks().some((candidate) => candidate.slug === book.slug);
 const seoDescription = book.mlbSummary ?? `${book.title}, a children's book about ${book.medicalTopics.join(', ')}.`;
 
+// Search Console (Dec 2026): these pages earn impressions but few clicks with
+// plain book-title tags. Give them titles that name the condition or experience
+// families search for. Other book pages keep their plain title.
+const seoTitleOverrides: Record<string, string> = {
+  'i-am-lucy': 'I Am Lucy: A Kabuki Syndrome Book for Kids Who Feel Different',
+  'when-molly-was-in-the-hospital':
+    'When Molly Was in the Hospital: A Book for Siblings of Hospitalized Children',
+  'little-critter-my-trip-to-the-hospital':
+    'My Trip to the Hospital: A Little Critter Book About Hospital Visits',
+  'bravery-soup': 'Bravery Soup: A Book About Courage and Anxiety for Kids',
+  'franklin-goes-to-the-hospital':
+    'Franklin Goes to the Hospital: A Book About Hospital Stays and Surgery',
+  'mallorys-65-roses': "Mallory's 65 Roses: A Cystic Fibrosis Book for Kids",
+  'juniper-the-girl-who-was-born-too-soon':
+    'Juniper, the Girl Who Was Born Too Soon: A NICU and Prematurity Book',
+  'tubie-kids-like-me': 'Tubie Kids Like Me: A Feeding Tube Book for Kids',
+};
+const seoTitle = seoTitleOverrides[book.slug] ?? book.title;
+
 const bookSchema = {
   '@context': 'https://schema.org',
   '@type': 'Book',
@@ -96,7 +115,7 @@ if (book.publicationYear) infoRows.push({ label: 'Published', value: String(book
 ---
 
 <BaseLayout
-  title={book.title}
+  title={seoTitle}
   description={seoDescription}
   image={coverImage}
   imageAlt={`${book.title} book cover`}
