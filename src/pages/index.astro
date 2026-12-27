@@ -51,8 +51,10 @@ const bookCount = publicBooks.length;
           <span aria-hidden="true" class="text-coral-400">♥</span>
         </h1>
         <p class="mt-5 max-w-xl text-lg text-ink-light">
-          Thoughtfully gathered children's books for hospital stays, heart conditions, cancer, procedures, feeding support,
-          NICU experiences, and more. Because a good story can bring comfort, courage, and connection.
+          Thoughtfully gathered children's books for hospital stays, heart conditions,
+          <a href="/topics/oncology/" class="font-semibold text-teal-700 underline decoration-teal-200 underline-offset-2 hover:text-coral-500">cancer</a>,
+          <a href="/topics/diabetes/" class="font-semibold text-teal-700 underline decoration-teal-200 underline-offset-2 hover:text-coral-500">type 1 diabetes</a>,
+          procedures, feeding support, NICU experiences, and more. Because a good story can bring comfort, courage, and connection.
         </p>
         <div class="mt-7 flex flex-wrap gap-3">
           <a href="/library/" class="btn-primary">
@@ -82,7 +84,7 @@ const bookCount = publicBooks.length;
   <section class="border-y border-teal-100 bg-white/60 py-6">
     <div class="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-4 sm:px-6 lg:justify-center lg:px-8">
       {
-        topics.slice(0, 8).map((topic) => (
+        topics.map((topic) => (
           <a href={`/topics/${topic.slug}/`} class="flex flex-shrink-0 flex-col items-center gap-2 text-center">
             <span class="flex h-12 w-12 items-center justify-center rounded-full bg-teal-100 text-teal-700">
               <TopicIcon name={topic.icon} />
