@@ -1,0 +1,12 @@
+# Old book URLs that Google indexed before those records were hidden by the
+# publish gate (no confirmed Amazon link). Send visitors to the NICU topic
+# instead of a 404. Added Dec 26, 2026 from Search Console 404 report.
+/books/lets-go-play/ /topics/nicu-prematurity/ 301
+/books/the-littlest-peanut/ /topics/nicu-prematurity/ 301
+/books/my-early-surprise/ /topics/nicu-prematurity/ 301
+/books/the-littlest-penguin/ /topics/nicu-prematurity/ 301
+/books/its-a-nicu-world/ /topics/nicu-prematurity/ 301
+/books/tiny-humans-big-lessons/ /topics/nicu-prematurity/ 301
+/books/our-nicu-journey-tiny-keepsake/ /topics/nicu-prematurity/ 301
+/books/from-small-beginnings/ /topics/nicu-prematurity/ 301
+/books/welcome-to-the-niczoo/ /topics/nicu-prematurity/ 301
