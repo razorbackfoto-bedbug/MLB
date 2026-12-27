@@ -7063,5 +7063,43 @@
     "title": "Rufus Comes Home",
     "verificationStatus": "Ready for website",
     "freeResource": true
+  },
+  {
+    "affiliateUrl": null,
+    "ageMax": 8,
+    "ageMin": 3,
+    "amazonProductUrl": "https://www.amazon.com/dp/B08RR5Z9BZ?tag=mightylittle-20",
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "author": "Ginger Vieira",
+    "bookType": "Storybooks",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9798585815744-L.jpg",
+    "faithBased": false,
+    "featured": false,
+    "format": "Storybook",
+    "illustrator": "Mike Lawson",
+    "isbn": "9798585815744",
+    "medicalTopics": [
+      "Diabetes",
+      "Type 1 Diabetes",
+      "Low Blood Sugar",
+      "Coping & Feelings"
+    ],
+    "mlbSummary": "Jax the Cat loves soccer, sandwiches, and riding his bike with friends, and he also has type 1 diabetes. When noticing a low feels hard, Jax meets other kids with type 1 and learns the words for what a low feels like, in a rhyming story by an author who has lived with type 1 since 1999.",
+    "notes": "ISBN confirmed across retailers. Amazon ASIN B08RR5Z9BZ supplied by Scott Dec 26, 2026. Also available in Spanish (Spanish catalog is separate data, not automatic).",
+    "publicationYear": 2020,
+    "publisherUrl": null,
+    "retailerName": null,
+    "siblingFocus": false,
+    "slug": "when-i-go-low",
+    "sourceCollections": [
+      "MLB library-gap expansion Dec 2026"
+    ],
+    "sourceUrl": null,
+    "title": "When I Go Low",
+    "verificationStatus": "Ready for website"
   }
 ]
