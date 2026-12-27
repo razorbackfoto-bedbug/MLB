@@ -7101,5 +7101,113 @@
     "sourceUrl": null,
     "title": "When I Go Low",
     "verificationStatus": "Ready for website"
+  },
+  {
+    "slug": "taking-diabetes-to-school",
+    "title": "Taking Diabetes to School",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781891383281-L.jpg",
+    "featured": false,
+    "author": "Kim Gosselin",
+    "illustrator": "Moss Freedman",
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "format": "Storybook",
+    "bookType": "Storybooks",
+    "medicalTopics": [
+      "Diabetes",
+      "Type 1 Diabetes"
+    ],
+    "siblingFocus": false,
+    "faithBased": false,
+    "ageMin": 5,
+    "ageMax": 9,
+    "isbn": "9781891383281",
+    "publicationYear": 2004,
+    "amazonProductUrl": "https://www.amazon.com/dp/1891383280?tag=mightylittle-20",
+    "affiliateUrl": null,
+    "publisherUrl": null,
+    "retailerName": null,
+    "mlbSummary": "A grade-schooler with diabetes tells his classmates what diabetes is, how he manages it at school, and what his friends can do to help. Includes ten tips for teachers and a kids quiz, making it a classroom-ready way to introduce type 1 diabetes.",
+    "verificationStatus": "Ready for website",
+    "sourceUrl": null,
+    "notes": "ISBN/ASIN verified via ThriftBooks, AbeBooks, Rochester libguide Dec 26, 2026. 3rd edition, JayJo Books.",
+    "sourceCollections": [
+      "MLB diabetes expansion Dec 2026"
+    ]
+  },
+  {
+    "slug": "even-superheroes-get-diabetes",
+    "title": "Even Superheroes Get Diabetes",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781598583021-L.jpg",
+    "featured": false,
+    "author": "Sue Ganz-Schmitt",
+    "illustrator": "Micah Chambers-Goldberg",
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "format": "Storybook",
+    "bookType": "Storybooks",
+    "medicalTopics": [
+      "Diabetes",
+      "Type 1 Diabetes"
+    ],
+    "siblingFocus": false,
+    "faithBased": false,
+    "ageMin": 4,
+    "ageMax": 8,
+    "isbn": "9781598583021",
+    "publicationYear": 2007,
+    "amazonProductUrl": "https://www.amazon.com/dp/1598583026?tag=mightylittle-20",
+    "affiliateUrl": null,
+    "publisherUrl": null,
+    "retailerName": null,
+    "mlbSummary": "Kelvin loves superheroes, and when he is diagnosed with type 1 diabetes he discovers the hero inside the illness. A comic-book style story about courage, insulin, and finding the gift within a hard diagnosis.",
+    "verificationStatus": "Ready for website",
+    "sourceUrl": null,
+    "notes": "ISBN/ASIN verified via AbeBooks, ThriftBooks, Open Library Dec 26, 2026. Dog Ear Publishing.",
+    "sourceCollections": [
+      "MLB diabetes expansion Dec 2026"
+    ]
+  },
+  {
+    "slug": "diabetes-doesnt-stop-maddie",
+    "title": "Diabetes Doesn't Stop Maddie!",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780807547038-L.jpg",
+    "featured": false,
+    "author": "Sarah Glenn Marsh",
+    "illustrator": "Maria Luisa Di Gravio",
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "format": "Storybook",
+    "bookType": "Storybooks",
+    "medicalTopics": [
+      "Diabetes",
+      "Type 1 Diabetes"
+    ],
+    "siblingFocus": false,
+    "faithBased": false,
+    "ageMin": 4,
+    "ageMax": 8,
+    "isbn": "9780807547038",
+    "publicationYear": 2020,
+    "amazonProductUrl": "https://www.amazon.com/dp/0807547034?tag=mightylittle-20",
+    "affiliateUrl": null,
+    "publisherUrl": null,
+    "retailerName": null,
+    "mlbSummary": "Maddie loves gymnastics, and type 1 diabetes does not stop her. She checks, counts, snacks, and keeps flipping, showing kids that diabetes is part of life, not the end of the things they love.",
+    "verificationStatus": "Ready for website",
+    "sourceUrl": null,
+    "notes": "ISBN/ASIN verified via Books-A-Million, Albert Whitman, library catalogs Dec 26, 2026.",
+    "sourceCollections": [
+      "MLB diabetes expansion Dec 2026"
+    ]
   }
 ]
