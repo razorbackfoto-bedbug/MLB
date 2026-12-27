@@ -7209,5 +7209,116 @@
     "sourceCollections": [
       "MLB diabetes expansion Dec 2026"
     ]
+  },
+  {
+    "slug": "becky-the-brave",
+    "title": "Becky the Brave: A Story About Epilepsy",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780807506011-L.jpg",
+    "featured": false,
+    "author": "Laurie Lears",
+    "illustrator": "Gail Piazza",
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "format": "Storybook",
+    "bookType": "Storybooks",
+    "medicalTopics": [
+      "Neurology",
+      "Epilepsy",
+      "Seizures"
+    ],
+    "siblingFocus": true,
+    "faithBased": false,
+    "ageMin": 5,
+    "ageMax": 8,
+    "isbn": "9780807506011",
+    "publicationYear": 2002,
+    "amazonProductUrl": "https://www.amazon.com/dp/080750601X?tag=mightylittle-20",
+    "affiliateUrl": null,
+    "publisherUrl": null,
+    "retailerName": null,
+    "mlbSummary": "After Becky has a seizure in class, she does not want to go back to school. Her shy younger sister finds the courage to tell Becky's classmates about epilepsy, so Becky can return without fear of being teased.",
+    "verificationStatus": "Ready for website",
+    "sourceUrl": null,
+    "notes": "ISBN/ASIN verified via Google Books Dec 26, 2026. Albert Whitman.",
+    "sourceCollections": [
+      "MLB epilepsy expansion Dec 2026"
+    ]
+  },
+  {
+    "slug": "mommy-i-feel-funny",
+    "title": "Mommy, I Feel Funny! A Child's Experience with Epilepsy",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781932279535-L.jpg",
+    "featured": false,
+    "author": "Danielle M. Rocheford",
+    "illustrator": null,
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "format": "Storybook",
+    "bookType": "Storybooks",
+    "medicalTopics": [
+      "Neurology",
+      "Epilepsy",
+      "Seizures"
+    ],
+    "siblingFocus": false,
+    "faithBased": false,
+    "ageMin": 6,
+    "ageMax": 10,
+    "isbn": "9781932279535",
+    "publicationYear": 2009,
+    "amazonProductUrl": "https://www.amazon.com/dp/1932279539?tag=mightylittle-20",
+    "affiliateUrl": null,
+    "publisherUrl": null,
+    "retailerName": null,
+    "mlbSummary": "Based on a true story, Nel is diagnosed with epilepsy after her first seizure. The story follows Nel and her family through the fear, questions, and understanding that come with a new diagnosis, and shows epilepsy does not have to hold a child back.",
+    "verificationStatus": "Ready for website",
+    "sourceUrl": null,
+    "notes": "ISBN/ASIN verified via Rochester libguide Dec 26, 2026.",
+    "sourceCollections": [
+      "MLB epilepsy expansion Dec 2026"
+    ]
+  },
+  {
+    "slug": "taking-seizure-disorders-to-school",
+    "title": "Taking Seizure Disorders to School: A Story About Epilepsy",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781891383168-L.jpg",
+    "featured": false,
+    "author": "Kim Gosselin",
+    "illustrator": null,
+    "audience": "Children & Families",
+    "audienceTags": [
+      "Children",
+      "Families"
+    ],
+    "format": "Storybook",
+    "bookType": "Storybooks",
+    "medicalTopics": [
+      "Neurology",
+      "Epilepsy",
+      "Seizures"
+    ],
+    "siblingFocus": false,
+    "faithBased": false,
+    "ageMin": 5,
+    "ageMax": 10,
+    "isbn": "9781891383168",
+    "publicationYear": 2001,
+    "amazonProductUrl": "https://www.amazon.com/dp/1891383167?tag=mightylittle-20",
+    "affiliateUrl": null,
+    "publisherUrl": null,
+    "retailerName": null,
+    "mlbSummary": "A young girl explains her seizure disorder to her classmates in a simple, honest story. Part of the Special Kids in School series, it helps teachers and friends understand epilepsy and what to do when a seizure happens.",
+    "verificationStatus": "Ready for website",
+    "sourceUrl": null,
+    "notes": "ISBN/ASIN verified via AbeBooks, ThriftBooks, BooksRun Dec 26, 2026. 2nd edition, JayJo Books.",
+    "sourceCollections": [
+      "MLB epilepsy expansion Dec 2026"
+    ]
   }
 ]
