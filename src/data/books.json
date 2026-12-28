@@ -7320,5 +7320,121 @@
     "sourceCollections": [
       "MLB epilepsy expansion Dec 2026"
     ]
-  }
+  },
+    {
+      "slug": "sticky-icky-booger-bugs",
+      "title": "Sticky Icky Booger Bugs: A Day in the Life of a Young Boy with Cystic Fibrosis",
+      "coverImage": "https://covers.openlibrary.org/b/isbn/9781480800830-L.jpg",
+      "featured": false,
+      "author": "Sherry Frith",
+      "illustrator": "Carol Newell Walter",
+      "audience": "Children & Families",
+      "audienceTags": [
+        "Children",
+        "Families"
+      ],
+      "format": "Storybook",
+      "bookType": "Storybooks",
+      "medicalTopics": [
+        "Respiratory",
+        "Cystic Fibrosis",
+        "Genetics",
+        "Chronic Illness"
+      ],
+      "siblingFocus": false,
+      "faithBased": false,
+      "ageMin": 0,
+      "ageMax": 7,
+      "isbn": "9781480800830",
+      "publicationYear": 2013,
+      "amazonProductUrl": "https://www.amazon.com/dp/148080083X?tag=mightylittle-20",
+      "affiliateUrl": null,
+      "publisherUrl": null,
+      "retailerName": null,
+      "mlbSummary": "Kory loves recess, soccer, and exploring his neighborhood, and he also has cystic fibrosis. Written by a mom whose two sons have CF, this picture book follows Kory through one day of puffs, coughs, nebulizers, and his shaker vest, using kid-friendly words for the thick mucus he works to keep away so he can stay out of the hospital and have fun.",
+      "verificationStatus": "Ready for website",
+      "sourceUrl": null,
+      "notes": "ISBN/ASIN verified via University of Rochester Mucci Family Resource Library libguide and Midwest Book Review Dec 28, 2026. Archway Publishing, 2013. Publisher age range 0-7.",
+      "sourceCollections": [
+        "MLB weekly expansion"
+      ]
+    },
+    {
+      "slug": "ghosts-graphic-novel",
+      "title": "Ghosts: A Graphic Novel",
+      "coverImage": "https://covers.openlibrary.org/b/isbn/9780545540629-L.jpg",
+      "featured": false,
+      "author": "Raina Telgemeier",
+      "illustrator": "Raina Telgemeier",
+      "audience": "Children & Families",
+      "audienceTags": [
+        "Children",
+        "Families"
+      ],
+      "format": "Storybook",
+      "bookType": "Storybooks",
+      "medicalTopics": [
+        "Respiratory",
+        "Cystic Fibrosis",
+        "Sibling Education",
+        "Chronic Illness",
+        "Coping & Feelings"
+      ],
+      "siblingFocus": true,
+      "faithBased": false,
+      "ageMin": 8,
+      "ageMax": 12,
+      "isbn": "9780545540629",
+      "publicationYear": 2016,
+      "amazonProductUrl": "https://www.amazon.com/dp/0545540623?tag=mightylittle-20",
+      "affiliateUrl": null,
+      "publisherUrl": null,
+      "retailerName": null,
+      "mlbSummary": "Cat's family moves to a foggy coastal town because the cool, salty air is better for her little sister Maya, who has cystic fibrosis. Maya is fearless and determined to meet the town's ghosts, while Cat is scared of losing her. A warm graphic novel for older kids and siblings facing big feelings about a brother or sister with CF.",
+      "verificationStatus": "Ready for website",
+      "sourceUrl": null,
+      "notes": "ISBN/ASIN verified via Publishers Weekly and Bookshop.org Dec 28, 2026; ages 8-12 via Scholastic Graphix. Paperback edition, 2016.",
+      "sourceCollections": [
+        "MLB weekly expansion"
+      ]
+    },
+    {
+      "slug": "no-matter-the-distance",
+      "title": "No Matter the Distance",
+      "coverImage": "https://covers.openlibrary.org/b/isbn/9780063006447-L.jpg",
+      "featured": false,
+      "author": "Cindy Baldwin",
+      "illustrator": null,
+      "audience": "Children & Families",
+      "audienceTags": [
+        "Children",
+        "Families"
+      ],
+      "format": "Storybook",
+      "bookType": "Storybooks",
+      "medicalTopics": [
+        "Respiratory",
+        "Cystic Fibrosis",
+        "Genetics",
+        "Chronic Illness",
+        "Coping & Feelings"
+      ],
+      "siblingFocus": false,
+      "faithBased": false,
+      "ageMin": 8,
+      "ageMax": 12,
+      "isbn": "9780063006447",
+      "publicationYear": 2023,
+      "amazonProductUrl": "https://www.amazon.com/dp/0063006448?tag=mightylittle-20",
+      "affiliateUrl": null,
+      "publisherUrl": null,
+      "retailerName": null,
+      "mlbSummary": "Eleven-year-old Penny has cystic fibrosis, with breathing treatments, medicines, and a hospital stay that can change her plans without warning. When a sick dolphin shows up in the creek behind her house, Penny finds her own story to tell. Written in verse by an author who lives with CF herself, for tweens who want to be seen as more than a diagnosis.",
+      "verificationStatus": "Ready for website",
+      "sourceUrl": null,
+      "notes": "ISBN/ASIN verified via Publishers Weekly and Bergen County Cooperative Library System Dec 28, 2026; ages 8-12 via Publishers Weekly. Quill Tree Books, 2023.",
+      "sourceCollections": [
+        "MLB weekly expansion"
+      ]
+    }
 ]
