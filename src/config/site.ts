@@ -60,6 +60,7 @@ export const SITE: SiteConfig = {
     quickLinks: [
       { label: 'Book Library', href: '/library/' },
       { label: 'Topics', href: '/topics/' },
+      { label: 'Free Guides', href: '/guides/' },
       { label: 'For Hospitals & Healthcare Teams', href: '/for-hospitals/' },
       { label: 'About', href: '/about/' },
       { label: 'Contact', href: '/contact/' },

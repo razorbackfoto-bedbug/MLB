@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BookCard from '../../components/BookCard.astro';
 import TopicIcon from '../../components/TopicIcon.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import { getGuidesForTopic } from '../../data/guides';
 import { getAllTopics, getBooksForTopic, getSpanishBooks, bookMatchesTopic, type Topic } from '../../lib/books';
 
 export function getStaticPaths() {
@@ -269,6 +271,7 @@ const faqHeadings: Record<string, string> = {
 const seoTitle = seoTitles[topic.slug] ?? `Children's Books About ${topic.label}`;
 const seoDescription = seoDescriptions[topic.slug] ?? `${topic.description} Browse ${books.length} curated ${books.length === 1 ? 'book' : 'books'} for children and families.`;
 const intro = topicIntros[topic.slug];
+const topicGuides = getGuidesForTopic(topic.slug);
 const activeFaq = faqByTopic[topic.slug] ?? null;
 const relatedLinks = relatedLinksByTopic[topic.slug] ?? [];
 const pagePath = `/topics/${topic.slug}/`;
@@ -369,6 +372,15 @@ const jsonLd = faqSchema ? [collectionSchema, breadcrumbSchema, faqSchema] : [co
             </p>
           )}
         </div>
+      </div>
+    </section>
+  )}
+
+  {topicGuides.length > 0 && (
+    <section class="mx-auto max-w-5xl px-4 pb-12 sm:px-6 lg:px-8">
+      <h2 class="font-display text-2xl font-semibold">Free printable guides</h2>
+      <div class="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {topicGuides.map((guide) => <GuideCard guide={guide} />)}
       </div>
     </section>
   )}

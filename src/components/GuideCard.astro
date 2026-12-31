@@ -1,0 +1,20 @@
+---
+import { guidePdfPath, type Guide } from '../data/guides';
+
+interface Props {
+  guide: Guide;
+}
+const { guide } = Astro.props as Props;
+---
+
+<article class="card flex flex-col p-6">
+  <p class="section-label">Free guide</p>
+  <h3 class="mt-2 font-display text-lg font-semibold">
+    <a href={`/guides/${guide.slug}/`} class="hover:text-teal-600">{guide.title}</a>
+  </h3>
+  <p class="mt-2 flex-1 text-sm text-ink-light">{guide.summary}</p>
+  <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold">
+    <a href={`/guides/${guide.slug}/`} class="text-teal-700 underline underline-offset-2" aria-label={`Read online: ${guide.title}`}>Read online</a>
+    <a href={guidePdfPath(guide)} download class="text-teal-700 underline underline-offset-2" aria-label={`Download PDF: ${guide.title}`}>Download PDF</a>
+  </div>
+</article>

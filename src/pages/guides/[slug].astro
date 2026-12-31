@@ -1,0 +1,160 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { guides, guidePdfPath, type Guide } from '../../data/guides';
+import { getBookBySlug, getTopicBySlug, type Book, type Topic } from '../../lib/books';
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+interface Props {
+  guide: Guide;
+}
+const { guide } = Astro.props as Props;
+const relatedBooks = guide.bookSlugs.map((slug) => getBookBySlug(slug)).filter((book): book is Book => Boolean(book));
+const relatedTopics = guide.topics.map((slug) => getTopicBySlug(slug)).filter((topic): topic is Topic => Boolean(topic));
+const pageUrl = `https://mightylittlebookshelf.com/guides/${guide.slug}/`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${pageUrl}#article`,
+    headline: guide.title,
+    description: guide.description,
+    url: pageUrl,
+    inLanguage: 'en-US',
+    isAccessibleForFree: true,
+    publisher: { '@id': 'https://mightylittlebookshelf.com/#organization' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mightylittlebookshelf.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Free guides', item: 'https://mightylittlebookshelf.com/guides/' },
+      { '@type': 'ListItem', position: 3, name: guide.title, item: pageUrl },
+    ],
+  },
+];
+---
+
+<BaseLayout title={guide.seoTitle} description={guide.description} ogType="article" jsonLd={jsonLd}>
+  <article class="guide mx-auto max-w-3xl px-4 pb-16 pt-8 sm:px-6 lg:px-8">
+    <nav class="no-print text-sm text-ink-light" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-teal-700">Home</a> /
+      <a href="/guides/" class="hover:text-teal-700">Free guides</a>
+    </nav>
+    <p class="print-only text-sm font-bold text-teal-700">Mighty Little Bookshelf · mightylittlebookshelf.com</p>
+
+    <h1 class="mt-5 font-display text-3xl font-semibold sm:text-4xl">{guide.title}</h1>
+    <p class="mt-4 text-lg leading-relaxed text-ink-light">{guide.intro}</p>
+    <div class="no-print mt-6">
+      <a href={guidePdfPath(guide)} download class="btn-primary">Download the free PDF</a>
+    </div>
+
+    <section class="mt-10">
+      <h2 class="font-display text-2xl font-semibold">Words you can use</h2>
+      <dl class="mt-4 divide-y divide-teal-100 border-y border-teal-100">
+        {guide.words.map((word) => (
+          <div class="row grid gap-1 py-4 sm:grid-cols-[11rem,1fr] sm:gap-5">
+            <dt class="font-bold text-teal-700">{word.term}</dt>
+            <dd>“{word.say}”</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="font-display text-2xl font-semibold">Questions children ask</h2>
+      <dl class="mt-4 space-y-4">
+        {guide.questions.map((question) => (
+          <div class="row">
+            <dt class="font-bold text-teal-700">{question.ask}</dt>
+            <dd class="mt-1">“{question.say}”</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="font-display text-2xl font-semibold">{guide.tips.heading}</h2>
+      <ul class="mt-4 list-disc space-y-2 pl-5">
+        {guide.tips.items.map((item) => <li>{item}</li>)}
+      </ul>
+    </section>
+
+    {guide.safety && (
+      <section class="keep mt-10 rounded-2xl border-2 border-coral-400 bg-white p-6">
+        <h2 class="font-display text-2xl font-semibold">{guide.safety.heading}</h2>
+        <ul class="mt-4 list-disc space-y-2 pl-5">
+          {guide.safety.items.map((item) => <li>{item}</li>)}
+        </ul>
+        <p class="mt-4 font-bold text-coral-600">{guide.safety.urgent}</p>
+      </section>
+    )}
+
+    <section class="keep mt-10">
+      <h2 class="font-display text-2xl font-semibold">Books that can help</h2>
+      <ul class="mt-4 space-y-2">
+        {relatedBooks.map((book) => (
+          <li>
+            <a href={`/books/${book.slug}/`} class="font-semibold text-teal-700 underline underline-offset-2">{book.title}</a>
+            <span class="text-ink-light"> by {book.author}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="no-print mt-4 text-ink-light">
+        Browse more:{' '}
+        {relatedTopics.map((topic, index) => (
+          <>{index > 0 && ', '}<a href={`/topics/${topic.slug}/`} class="font-semibold text-teal-700 underline underline-offset-2">{topic.label}</a></>
+        ))}
+      </p>
+    </section>
+
+    <section class="print-only keep mt-8">
+      <h2 class="font-display text-2xl font-semibold">{guide.kidPrompt}</h2>
+      <div class:list={["kid-box mt-3 rounded-2xl border-2 border-dashed border-teal-300", guide.safety && "kid-box-short"]}></div>
+      <p class="mt-4 font-bold text-teal-700">Questions for our care team</p>
+      <div class="mt-7 border-b border-ink-light"></div>
+      <div class="mt-8 border-b border-ink-light"></div>
+    </section>
+
+    <footer class="mt-10 border-t border-teal-100 pt-5 text-sm text-ink-light">
+      <p>
+        General information to help families talk with children. It is not medical advice. Your child’s healthcare team knows your child, so follow their instructions if they differ from this guide.
+      </p>
+      <p class="mt-3 font-bold">Sources</p>
+      <ul class="mt-1 space-y-1">
+        {guide.sources.map((source) => (
+          <li><a href={source.href} class="underline underline-offset-2" rel="noopener">{source.label}</a></li>
+        ))}
+      </ul>
+      <p class="mt-3">Updated {guide.updated}. Free to print and share unchanged.</p>
+    </footer>
+  </article>
+</BaseLayout>
+
+<style is:global>
+  .print-only { display: none; }
+  @media print {
+    @page { size: letter; margin: 0.5in 0.65in; }
+    body { background: #fff !important; }
+    body > *:not(main), .no-print { display: none !important; }
+    .print-only { display: block; }
+    .guide { max-width: none; padding: 0; font-size: 10.5pt; line-height: 1.32; }
+    .guide h1 { font-size: 21pt; line-height: 1.15; margin-top: 8pt; }
+    .guide h2 { font-size: 14pt; break-after: avoid; }
+    .guide h1 + p { font-size: 11.5pt; margin-top: 7pt; }
+    .guide > section { margin-top: 12pt; }
+    .guide > section.border-2 { padding: 10pt 14pt; }
+    .guide > section > dl, .guide > section > ul { margin-top: 6pt; }
+    .guide .row { break-inside: avoid; padding-top: 5pt; padding-bottom: 5pt; }
+    .guide .space-y-4 > .row { margin-top: 0 !important; padding: 3pt 0; }
+    .guide .space-y-2 > li { margin-top: 2pt !important; }
+    .guide .kid-box { height: 1.6in; }
+    .guide .kid-box-short { height: 1.05in; }
+    .guide .keep { break-inside: avoid; }
+    .guide > footer { margin-top: 14pt; padding-top: 8pt; font-size: 8.5pt; break-inside: avoid; }
+  }
+</style>
