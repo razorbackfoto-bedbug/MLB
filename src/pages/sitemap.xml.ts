@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getAllBooks, getAllTopics, getSpanishBooks, bookMatchesTopic } from '../lib/books';
+import { guides } from '../data/guides';
 
 export const prerender = true;
 
@@ -30,6 +31,7 @@ export const GET: APIRoute = () => {
     ['/library/', 0.9],
     ['/topics/', 0.9],
     ['/for-hospitals/', 0.8],
+    ['/guides/', 0.8],
     ['/about/', 0.6],
     ['/editorial-policy/', 0.5],
     ['/contact/', 0.4],
@@ -54,6 +56,10 @@ export const GET: APIRoute = () => {
 
   for (const topic of allTopics.filter((candidate) => spanishBooks.some((book) => bookMatchesTopic(book, candidate)))) {
     urls.push(urlEntry(`/es/topics/${topic.slug}/`, 0.7));
+  }
+
+  for (const guide of guides) {
+    urls.push(urlEntry(`/guides/${guide.slug}/`, 0.8, 'monthly'));
   }
 
   for (const book of getAllBooks()) {
